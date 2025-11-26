@@ -1,0 +1,324 @@
+
+/* GENERAL SETTINGS START */
+$primaryColor: #FF6B35;      // Vibrant Orange
+$secondaryColor: #1A1A2E;    // Dark Navy Blue
+$tertiaryColor: #16213E;     // Deep Blue
+$quaternaryColor: #E94560;   // Red Accent
+$quinaryColor: #8d7373;      // Light Gray
+$accentColor: #4ECCA3;       // Teal Green
+$bgGradientStart: #afcbe7;   // Light Blue Gray
+$bgGradientEnd: #E8EEF2;     // Lighter Blue
+
+.primary-color { color: $primaryColor; }
+.secondary-color { color: $secondaryColor; }
+.tertiary-color { color: $tertiaryColor; }
+.quaternary-color { color: $quaternaryColor; }
+.quinary-color { color: $quinaryColor; }
+.accent-color { color: $accentColor; }
+
+.primary-bg-color { background-color: $primaryColor;  }
+.secondary-bg-color { background-color: $secondaryColor; }
+.tertiary-bg-color { background-color: $tertiaryColor; }
+.quaternary-bg-color { background-color: $quaternaryColor; }
+.quinary-bg-color { background-color: $quinaryColor; }
+.accent-bg-color { background-color: $accentColor; }
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&display=swap');
+
+* {
+    font-family: 'Open Sans', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, $bgGradientStart 0%, $bgGradientEnd 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+#root {
+    background: linear-gradient(135deg, #838d97 0%, #666e74 100%);
+    min-height: 100vh;
+}
+
+.fw-400 { font-weight: 400; }
+.fw-500 { font-weight: 500; }
+.fw-600 { font-weight: 600; }
+.fw-700 { font-weight: 700; }
+.fw-800 { font-weight: 800; }
+
+svg polyline {
+    stroke: $quinaryColor;
+}
+/* GENERAL SETTINGS END */
+
+/* MOBILE SETTINGS START */
+@media only screen and (min-width: 768px) {
+    #slider .banner-section {
+        min-height: 500px;
+    }
+}
+/* MOBILE SETTINGS END */
+
+
+/* HEADER START */
+header#header > .header-line-2 {
+    background-color: $primaryColor;
+}
+header#header > .header-line-2 .header-line-2-icon {
+    margin-top:-3px;
+}
+/* HEADER END */
+
+/* SLIDER START */
+.carousel, .carousel-caption, .carousel-inner {
+    position: static;
+}
+.carousel-indicators, .carousel-control-prev, .carousel-control-next {
+    display: none;
+}
+
+#slider {
+    background: linear-gradient(135deg, $bgGradientStart 0%, $bgGradientEnd 100%);
+}
+#slider .next-button:hover {
+    background-color: $accentColor;
+}
+#slider .prev-button:hover {
+    background-color: $quaternaryColor;
+}
+
+#slider .banner-section {
+    background-image: url("assets/images/banner-bg.jpg");
+    background-repeat: no-repeat;
+    background-position-x: right;
+    background-position-y: top;
+    background-size: contain;
+}
+/* SLIDER END */
+
+/* ABOUT SECTION START */
+#about-section {
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    padding: 40px 0;
+}
+#about-section .readmore-btn {
+    background-color: $primaryColor;
+    border-radius: 3px;
+    color: $quinaryColor;
+    text-align: center;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+#about-section .readmore-btn:hover {
+    background-color: $accentColor;
+    transform: scale(1.05);
+}
+/* ABOUT SECTION END */
+
+
+/* CAR SEARCH START */
+#car-search {
+    background-color:$tertiaryColor;
+}
+#car-search .search-btn {
+    background-color: $primaryColor;
+    color: $quinaryColor;
+    text-transform: uppercase;
+    border:0;
+}
+#car-search a:not([disabled]) .search-btn:hover {
+    color: $tertiaryColor;
+    background-color: $quinaryColor;
+}
+/* CAR SEARCH END */
+
+
+/* CAR OFFERS START */
+#car-offers {
+    background-color: #ffffff;
+    padding: 40px 0;
+}
+#car-offers .gallery-box {
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    background: white;
+}
+#car-offers .gallery-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 25px rgba(255, 107, 53, 0.2);
+}
+#car-offers .rent-now-button {
+    transition: all 0.3s ease;
+}
+#car-offers .rent-now-button:hover {
+    color: white;
+    background-color: $accentColor !important;
+    transform: scale(1.05);
+}
+/* CAR OFFERS END */
+
+
+/* FEATURES SECTION START */
+#features-section {
+    background-color:$tertiaryColor;
+}
+/* FEATURES SECTION END */
+
+
+/* CONTACT SECTION START */
+#contact-section {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 60px 0;
+}
+#contact-section .primary-bg-color {
+    background: linear-gradient(135deg, $primaryColor 0%, $quaternaryColor 100%) !important;
+    border-radius: 20px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.15);
+}
+/* CONTACT SECTION END */
+
+
+/* FOOTER START */
+#footer {
+    background: linear-gradient(135deg, $tertiaryColor 0%, $secondaryColor 100%);
+}
+#footer .social-icon {
+
+}
+#footer .social-icon ul li {
+    float:left;
+    margin: 3px;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, $primaryColor 0%, $quaternaryColor 100%);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+#footer .social-icon ul li:hover {
+    transform: scale(1.1);
+    background: linear-gradient(135deg, $accentColor 0%, #45B393 100%);
+}
+
+#footer .social-icon ul li a {
+    font-size:20px;
+    color: white;
+}
+#footer .social-icon ul li a svg {
+    margin-top:-3px;
+}
+/* FOOTER END */
+
+/* MY RENTALS START */
+#my-rentals {
+    clear:both;
+    background: linear-gradient(135deg, $bgGradientStart 0%, $bgGradientEnd 100%);
+    min-height: 100vh;
+    padding: 20px 0;
+}
+#my-rentals .card {
+    border-radius: 15px;
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.1);
+    border: none;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+#my-rentals .card:hover {
+    box-shadow: 0px 8px 30px rgba(255, 107, 53, 0.15);
+    transform: translateY(-3px);
+}
+/* MY RENTALS END */
+
+/* CAR DETAIL START */
+#car-detail {
+    background: linear-gradient(135deg, $bgGradientStart 0%, $bgGradientEnd 100%);
+    min-height: 100vh;
+    padding: 20px 0;
+}
+#car-detail .list-group-item {
+    border-left: 4px solid transparent;
+    transition: all 0.3s ease;
+}
+#car-detail .list-group-item:hover {
+    border-left: 4px solid $primaryColor;
+    background-color: rgba(255, 107, 53, 0.05);
+}
+#car-detail .alert-info {
+    background: linear-gradient(135deg, #E3F2FD 0%, #BBDEFB 100%);
+    border: 2px solid $accentColor;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(78, 204, 163, 0.2);
+}
+/* CAR DETAIL END */
+
+/* VEHICLES PAGE START */
+#vehicles {
+    background: linear-gradient(135deg, $bgGradientStart 0%, $bgGradientEnd 100%);
+    min-height: 100vh;
+}
+/* VEHICLES PAGE END */
+
+/* AUTH PAGES START */
+#login, #sign-up {
+    background: linear-gradient(135deg, $bgGradientStart 0%, $bgGradientEnd 100%);
+    min-height: 100vh;
+}
+#login .card, #sign-up .card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0px 5px 25px rgba(0, 0, 0, 0.1);
+    border: none;
+}
+/* AUTH PAGES END */
+
+/* ABOUT PAGE START */
+#about {
+    background: linear-gradient(135deg, $bgGradientStart 0%, $bgGradientEnd 100%);
+    min-height: 100vh;
+}
+/* ABOUT PAGE END */
+
+/* SERVICES PAGE START */
+#services {
+    background: linear-gradient(135deg, $bgGradientStart 0%, $bgGradientEnd 100%);
+    min-height: 100vh;
+}
+/* SERVICES PAGE END */
+
+/* CLIENT PAGE START */
+#client {
+    background: linear-gradient(135deg, $bgGradientStart 0%, $bgGradientEnd 100%);
+    min-height: 100vh;
+}
+/* CLIENT PAGE END */
+
+/* CONTACT PAGE START */
+#contact {
+    background: linear-gradient(135deg, $bgGradientStart 0%, $bgGradientEnd 100%);
+    min-height: 100vh;
+}
+/* CONTACT PAGE END */
+
+/* HOMEPAGE START */
+#homepage {
+    background: linear-gradient(135deg, $bgGradientStart 0%, $bgGradientEnd 100%);
+}
+/* HOMEPAGE END */
+
+
+.react-select .select__control {
+    border-radius: 0 5px 5px 0;
+}
+.recaptcha > div > div {
+    margin: auto;
+}
+
+header.admin-header .navbar-expand-lg .navbar-nav .nav-link {
+    color: $tertiaryColor;
+}
+header.admin-header .dropdown-item.active, .dropdown-item:active {
+    color: $tertiaryColor;
+    background-color: #ffffff;
+}

@@ -27,11 +27,11 @@ const Footer = () => {
                 <Row>
                   <Col>
                     <h4 className="fs-4 text-white fw-700">Information</h4>
-                    <p className="fs-6 text-white m-0">There are many variations of passages of Lorem Ipsum available, but the majority </p>
+                    <p className="fs-6 text-white m-0">Your trusted partner for reliable car rentals. We provide quality vehicles and excellent service to make your journey comfortable and memorable.</p>
                   </Col>
                   <Col>
                     <h4 className="fs-4 text-white fw-700">Helpful Links</h4>
-                    <p className="fs-6 text-white m-0">There are many variations of passages of Lorem Ipsum available, but the majority </p>
+                    <p className="fs-6 text-white m-0">Explore our services, browse available vehicles, read customer reviews, and contact us for any assistance. We're here to help you 24/7.</p>
                   </Col>
                   <Col>
                     <h4 className="fs-4 text-white fw-700">Contact Us</h4>

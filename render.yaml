@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: car-rental-system
+    env: static
+    buildCommand: chmod +x ./build.sh && ./build.sh
+    staticPublishPath: build
+    envVars:
+      - key: NODE_VERSION
+        value: 16.13.0
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html

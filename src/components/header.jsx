@@ -62,33 +62,27 @@ const Header = () => {
                                 <Nav.Link as={Link} to="/vehicles" eventKey="i">Vehicles</Nav.Link>
                                 <Nav.Link as={Link} to="/client" eventKey="i">Client</Nav.Link>
                                 <Nav.Link as={Link} to="/contact" eventKey="i">Contact</Nav.Link>
-                            </Nav>
-                            <Nav>
-                                {
-                                    user.email
-                                        ?
-                                        <>
-                                            <Nav.Link as={Link} to="/my-rentals" eventKey="i">My Rentals</Nav.Link>
-                                        </>
-                                        :
-                                        <>
-                                            <Nav.Link as={Link} to="/login" className="d-inline px-0-md" eventKey="i">Login <FaUser className="align-text-top"/></Nav.Link>
-                                            <RxSlash className="mt-2 d-none d-lg-block"/>
-                                            <Nav.Link as={Link} to="/sign-up" className="d-inline px-0-md" eventKey="i">Sign Up <FaUserPlus size="1.1em" className="align-text-top"/></Nav.Link>
-                                        </>
-                                }
-                            </Nav>
-                            <Nav className="mx-auto">
                                 {
                                     user.email && (
-                                        <Nav.Link as={Link} to="/admin-reservations" eventKey="i">History</Nav.Link>
+                                        <>
+                                            <Nav.Link as={Link} to="/my-rentals" eventKey="i">My Rentals</Nav.Link>
+                                            <Nav.Link as={Link} to="/admin-reservations" eventKey="i">History</Nav.Link>
+                                        </>
                                     )
                                 }
                             </Nav>
                             <Nav>
                                 <Nav.Link as={Link} to="/" onClick={handleHelpButtonClick}>Help <LiaHandsHelpingSolid size="1.25em" className="align-text-bottom"/></Nav.Link>
                                 {
-                                    user.email && <Button variant="danger" className="py-0" onClick={handleLogout} eventKey="i">Log out</Button>
+                                    !user.email ? (
+                                        <>
+                                            <Nav.Link as={Link} to="/login" className="d-inline px-0-md" eventKey="i">Login <FaUser className="align-text-top"/></Nav.Link>
+                                            <RxSlash className="mt-2 d-none d-lg-block"/>
+                                            <Nav.Link as={Link} to="/sign-up" className="d-inline px-0-md" eventKey="i">Sign Up <FaUserPlus size="1.1em" className="align-text-top"/></Nav.Link>
+                                        </>
+                                    ) : (
+                                        <Button variant="danger" className="py-0" onClick={handleLogout} eventKey="i">Log out</Button>
+                                    )
                                 }
                             </Nav>
                         </Navbar.Collapse>

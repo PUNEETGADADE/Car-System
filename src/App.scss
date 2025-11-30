@@ -36,7 +36,6 @@ body {
 }
 
 #root {
-    background: linear-gradient(135deg, #838d97 0%, #666e74 100%);
     min-height: 100vh;
 }
 
@@ -88,7 +87,7 @@ header#header > .header-line-2 .header-line-2-icon {
 }
 
 #slider .banner-section {
-    background-image: url("assets/images/banner-bg.jpg");
+    background-image: url("../assets/images/banner-bg.jpg");
     background-repeat: no-repeat;
     background-position-x: right;
     background-position-y: top;

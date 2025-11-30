@@ -2,7 +2,7 @@
   "name": "rentacar-reactjs",
   "version": "0.1.0",
   "private": true,
-  "homepage": ".",
+  "homepage": "https://PUNEETGADADE.github.io/Car_rent_system",
   "dependencies": {
     "@react-buddy/ide-toolbox": "^2.4.0",
     "@reduxjs/toolkit": "^1.9.5",

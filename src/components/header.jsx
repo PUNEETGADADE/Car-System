@@ -38,9 +38,8 @@ const Header = () => {
         )
     }
 
-    return <>
-        {
-            !location.pathname.includes("admin") &&
+    return (
+        !location.pathname.includes("admin") ? (
             <header id="header">
                 {
                     isAdmin(user.role) &&
@@ -115,8 +114,8 @@ const Header = () => {
                     </Row>
                 </Container>
             </header>
-        }
-    </>
+        ) : null
+    );
 };
 
 export default Header;

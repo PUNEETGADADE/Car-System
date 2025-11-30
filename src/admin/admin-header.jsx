@@ -95,6 +95,7 @@ const AdminHeader = () => {
                         </Nav>
                         <Nav className="ms-lg-3 mt-2 mt-lg-0">
                             <Nav.Link as={Link} to="rentals" eventKey="i">User Rentals</Nav.Link>
+                            <Nav.Link as={Link} to="/admin-reservations" eventKey="i">History</Nav.Link>
                             <Nav.Link as={Link} to="contact-form" eventKey="i">Contact Form</Nav.Link>
                         </Nav>
                     </Navbar.Collapse>

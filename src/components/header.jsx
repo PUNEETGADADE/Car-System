@@ -67,7 +67,9 @@ const Header = () => {
                                 {
                                     user.email
                                         ?
-                                        <Nav.Link as={Link} to="/my-rentals" eventKey="i">My Rentals <LiaCarSideSolid size="1.25em" className="align-text-top"/></Nav.Link>
+                                        <>
+                                            <Nav.Link as={Link} to="/my-rentals" eventKey="i">My Rentals</Nav.Link>
+                                        </>
                                         :
                                         <>
                                             <Nav.Link as={Link} to="/login" className="d-inline px-0-md" eventKey="i">Login <FaUser className="align-text-top"/></Nav.Link>
@@ -75,6 +77,15 @@ const Header = () => {
                                             <Nav.Link as={Link} to="/sign-up" className="d-inline px-0-md" eventKey="i">Sign Up <FaUserPlus size="1.1em" className="align-text-top"/></Nav.Link>
                                         </>
                                 }
+                            </Nav>
+                            <Nav className="mx-auto">
+                                {
+                                    user.email && (
+                                        <Nav.Link as={Link} to="/admin-reservations" eventKey="i">History</Nav.Link>
+                                    )
+                                }
+                            </Nav>
+                            <Nav>
                                 <Nav.Link as={Link} to="/" onClick={handleHelpButtonClick}>Help <LiaHandsHelpingSolid size="1.25em" className="align-text-bottom"/></Nav.Link>
                                 {
                                     user.email && <Button variant="danger" className="py-0" onClick={handleLogout} eventKey="i">Log out</Button>
@@ -102,7 +113,7 @@ const Header = () => {
                                 <Col xs={12} md={4}>
                           <span className="fs-6">
                             <GrMail className="header-line-2-icon"/>&nbsp;
-                              <a href="mailto:abc@gmail.com" target="_blank" className="text-white">abc@gmail.com</a>
+                              <a href="mailto:puneet2005@gmail.com" target="_blank" className="text-white">puneet2005@gmail.com</a>
                           </span>
                                 </Col>
                             </Row>

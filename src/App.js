@@ -45,8 +45,9 @@ import VehicleModels from "./admin/vehicles-manager/vehicle-models";
 import VehicleCars from "./admin/vehicles-manager/vehicle-cars";
 import UsersManager from "./admin/users-manager/users-manager";
 import LocationsManager from "./admin/locations-manager/locations-manager";
-import RentalsManager from "./admin/rentals-manager/rentals-manager";
+import UserRentalsManager from "./admin/rentals-manager/rentals-manager";
 import ContactFormManager from "./admin/contact-form-manager/contact-form-manager";
+import Rentals from "./pages/rentals/rentals";
 
 function App() {
 
@@ -68,7 +69,7 @@ function App() {
                             <Route path="cars" element={<VehicleCars />} />
                         </Route>
                         <Route path="locations" element={<LocationsManager />} />
-                        <Route path="rentals" element={<RentalsManager />} />
+                        <Route path="rentals" element={<UserRentalsManager />} />
                         <Route path="contact-form" element={<ContactFormManager />} />
                     </Route>
 
@@ -83,6 +84,7 @@ function App() {
                   <Route path="/vehicles" element={<Vehicles />} />
                   <Route path="/contact" element={<Contact />} />
                   <Route path="/my-rentals" element={<AuthGuard><MyRentals /></AuthGuard>} />
+                  <Route path="/admin-reservations" element={<AuthGuard><Rentals /></AuthGuard>} />
 
                   <Route path="/cars/:carBrand/:carModel/:carId" element={<CarDetail />} />
                 </Routes>

@@ -33,6 +33,7 @@ body {
     line-height: 1.80857;
     font-weight: normal;
     overflow-x: hidden;
+    background-color: #f0f2f5;
 }
 
 a {
@@ -171,8 +172,8 @@ img {
 }
 
 .form-control:focus {
-    border-color: #ffffff !important;
-    box-shadow: 0 0 0 .2rem rgba(255, 255, 255, .25);
+    border-color: #f0f2f5 !important;
+    box-shadow: 0 0 0 .2rem rgba(240, 242, 245, .25);
 }
 
 .navbar-form input {
@@ -278,7 +279,7 @@ button {
 .call_text a {
     width: 100%;
     float: left;
-    color: #ffffff;
+    color: #f0f2f5;
     font-size: 16px;
     padding: 0px 20px;
 }
@@ -346,7 +347,7 @@ button {
 
 .nice-select {
     width: 100%;
-    background-color: #ffffff !important;
+    background-color: #f0f2f5 !important;
     border: 0px;
     border-radius: 3px;
 }
@@ -385,7 +386,7 @@ span.current {
 
 .search_btn a:hover {
     color: #363636;
-    background-color: #ffffff;
+    background-color: #e9ecef;
 }
 
 
@@ -427,7 +428,7 @@ span.current {
 .gallery_box {
     width: 100%;
     float: left;
-    background-color: #ffffff;
+    background-color: #f0f2f5;
     height: auto;
     padding: 20px 20px;
     box-shadow: 0px 0px 6px 6px #f4f3f2;
@@ -590,7 +591,7 @@ span.current {
 .client_taital_box {
     width: 100%;
     float: left;
-    background-color: #ffffff;
+    background-color: #f0f2f5;
     height: auto;
     padding: 0px 20px 30px 20px;
     box-shadow: 0px 0px 10px 10px #ebebea;
@@ -631,6 +632,18 @@ span.current {
 
 
 /* client section end */
+
+/* Bootstrap Card Override */
+.card {
+    background-color: #f0f2f5;
+    border: 1px solid #e9ecef;
+}
+
+.card-title {
+    color: #363636;
+}
+
+/* End Bootstrap Card Override */
 
 /* contact section start */
 
@@ -674,7 +687,7 @@ span.current {
     font-size: 16px;
     color: #2a2a2c;
     border: 0px;
-    background-color: #ffffff;
+    background-color: #f0f2f5;
     padding: 11px 20px;
     margin-top: 20px;
     border-radius: 5px;
@@ -691,7 +704,7 @@ input.mail_text::placeholder {
     width: 100%;
     height: 110px;
     font-size: 18px;
-    background-color: #ffffff;
+    background-color: #f0f2f5;
     padding: 40px 20px 0px 20px;
     border: 0px;
     height: 110px;
@@ -727,7 +740,7 @@ textarea#comment.massage-bt::placeholder {
 
 .send_bt a:hover {
     color: #363636;
-    background-color: #ffffff;
+    background-color: #f0f2f5;
 }
 
 .map_main {
@@ -738,6 +751,23 @@ textarea#comment.massage-bt::placeholder {
 
 
 /* contact section end */
+
+/* Form Control Override */
+.form-control {
+    background-color: #f0f2f5;
+    border: 1px solid #ced4da;
+    color: #495057;
+}
+
+.form-control:focus {
+    border-color: #f0f2f5 !important;
+    box-shadow: 0 0 0 .2rem rgba(240, 242, 245, .25);
+}
+
+.form-control::placeholder {
+    color: #6c757d;
+}
+/* End Form Control Override */
 
 
 /* footer section start */
@@ -806,8 +836,8 @@ textarea#comment.massage-bt::placeholder {
 .social_icon li a {
     float: left;
     padding: 2px 7px;
-    background-color: #ffffff;
-    color: #2e2e2e;
+    background-color: #f0f2f5;
+    color: #495057;
     border-radius: 100%;
     font-size: 20px;
     margin-right: 5px;
@@ -818,17 +848,17 @@ textarea#comment.massage-bt::placeholder {
 
 .social_icon li a:hover {
     background-color: #fe5b29;
-    color: #ffffff;
+    color: #f0f2f5;
 }
 
 .update_mail {
-    color: #ffffff;
+    color: #f0f2f5;
     width: 100%;
     height: 55px;
     font-size: 18px;
     padding: 10px 20px 0px 0px;
     background-color: transparent;
-    border-bottom: 1px solid #ffffff !important;
+    border-bottom: 1px solid #f0f2f5 !important;
     border: 0px;
     margin: 0 auto;
     justify-content: center;
@@ -837,7 +867,7 @@ textarea#comment.massage-bt::placeholder {
 }
 
 textarea#comment::placeholder {
-    color: #fff;
+    color: #f8f9fa;
 }
 
 .subscribe_bt {
@@ -849,7 +879,7 @@ textarea#comment::placeholder {
 .subscribe_bt a {
     width: 100%;
     float: left;
-    color: #ffffff;
+    color: #f0f2f5;
     font-size: 16px;
     padding: 8px 0px;
     text-transform: uppercase;
@@ -860,7 +890,7 @@ textarea#comment::placeholder {
 
 .subscribe_bt a:hover {
     color: #363636;
-    background-color: #ffffff;
+    background-color: #e9ecef;
 }
 
 .location_text {
@@ -871,7 +901,7 @@ textarea#comment::placeholder {
 .location_text a {
     width: 100%;
     float: left;
-    color: #ffffff;
+    color: #f0f2f5;
     font-size: 16px;
 }
 

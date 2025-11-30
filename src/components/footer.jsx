@@ -3,7 +3,7 @@ import {Container, Row, Col, Form, Button} from "react-bootstrap";
 import {IoLocation} from "react-icons/io5";
 import {BsTelephoneFill} from "react-icons/bs";
 import {GrMail} from "react-icons/gr";
-import {BiLogoFacebook, BiLogoLinkedin} from "react-icons/bi";
+import {BiLogoFacebook, BiLogoLinkedin, BiLogoGithub} from "react-icons/bi";
 import {AiFillInstagram, AiOutlineTwitter} from "react-icons/ai";
 import {useLocation} from "react-router-dom";
 
@@ -48,15 +48,13 @@ const Footer = () => {
                       <br/>
                       <span>
                     <GrMail className="header-line-2-icon"/>&nbsp;
-                        <a href="mailto:abc@gmail.com" target="_blank" className="text-white">abc@gmail.com</a>
+                        <a href="mailto:puneet2005@gmail.com" target="_blank" className="text-white">puneet2005@gmail.com</a>
                   </span>
                     </p>
                     <div className="social-icon">
                       <ul>
-                        <li><a href="https://www.facebook.com/" target="_blank"><BiLogoFacebook/></a></li>
-                        <li><a href="https://twitter.com/" target="_blank"><AiOutlineTwitter/></a></li>
-                        <li><a href="https://www.linkedin.com/" target="_blank"><BiLogoLinkedin/></a></li>
-                        <li><a href="https://www.instagram.com/" target="_blank"><AiFillInstagram/></a></li>
+                        <li><a href="https://github.com/PUNEETGADADE" target="_blank"><BiLogoGithub/></a></li>
+                        <li><a href="https://www.linkedin.com/in/puneet-gadade1324" target="_blank"><BiLogoLinkedin/></a></li>
                       </ul>
                     </div>
                   </Col>
@@ -67,7 +65,7 @@ const Footer = () => {
               <Col>
                 <p className="text-white text-center fs-6 mt-2 mb-1">
                   {new Date().getFullYear()} All Rights Reserved. Developed & Designed by &nbsp;
-                  <a href="https://github.com/fbatuhanr/" target="_blank" className="text-primary">fbatuhanr</a>
+                  <a href="https://github.com/PUNEETGADADE/" target="_blank" className="text-primary">puneet</a>
                 </p>
               </Col>
             </Row>

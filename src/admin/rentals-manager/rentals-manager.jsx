@@ -11,7 +11,7 @@ import {doc, getDocs, deleteDoc, query, collection, where} from "firebase/firest
 import { db } from "../../config/firebase";
 import Swal from "sweetalert2";
 
-const RentalsManager = () => {
+const UserRentalsManager = () => {
 
     const [isLoading, setIsLoading] = useState(true);
 
@@ -138,7 +138,7 @@ const RentalsManager = () => {
 
     return (
         <div>
-            <h1>Rentals Management</h1>
+            <h1>User Rentals Management</h1>
             <div className="d-grid gap-2 p-3">
                 {
                     !isLoading
@@ -287,4 +287,4 @@ const RentalsManager = () => {
     );
 };
 
-export default RentalsManager;
+export default UserRentalsManager;

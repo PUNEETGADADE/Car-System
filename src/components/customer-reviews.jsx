@@ -61,7 +61,7 @@ const CustomerReview = () => {
                   <Row>
                       <Col xs={2} className="position-relative">
                           <div className="position-absolute top-50">
-                              <Button variant="outline-dark" onClick={onPrevClick} className="primary-bg-color border-0 rounded-0" size="lg"><GrPrevious color="white"/></Button>
+                              <Button variant="outline-dark" onClick={onPrevClick} className="primary-bg-color border-0 rounded-0" size="lg"><GrPrevious color="#f0f2f5"/></Button>
                           </div>
                       </Col>
                       <Col xs={8} className="p-0">
@@ -71,7 +71,7 @@ const CustomerReview = () => {
                       </Col>
                       <Col xs={2} className="position-relative">
                           <div className="position-absolute top-50">
-                              <Button variant="outline-dark" onClick={onNextClick} className="primary-bg-color border-0 rounded-0" size="lg"><GrNext color="white"/></Button>
+                              <Button variant="outline-dark" onClick={onNextClick} className="primary-bg-color border-0 rounded-0" size="lg"><GrNext color="#f0f2f5"/></Button>
                           </div>
                       </Col>
                   </Row>

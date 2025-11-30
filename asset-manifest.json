@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/Car-System/static/css/main.6009234e.css",
+    "main.js": "/Car-System/static/js/main.4a416fa0.js",
+    "static/js/453.bc7cdd0c.chunk.js": "/Car-System/static/js/453.bc7cdd0c.chunk.js",
+    "static/media/about-image.png": "/Car-System/static/media/about-image.bd7c41a463c1afc63d58.png",
+    "static/media/banner-bg.jpg": "/Car-System/static/media/banner-bg.6a23972915b9f691eddd.jpg",
+    "index.html": "/Car-System/index.html",
+    "main.6009234e.css.map": "/Car-System/static/css/main.6009234e.css.map",
+    "main.4a416fa0.js.map": "/Car-System/static/js/main.4a416fa0.js.map",
+    "453.bc7cdd0c.chunk.js.map": "/Car-System/static/js/453.bc7cdd0c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6009234e.css",
+    "static/js/main.4a416fa0.js"
+  ]
+}
